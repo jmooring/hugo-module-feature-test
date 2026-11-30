@@ -22,13 +22,9 @@
       enable = true
     [markup.goldmark.extensions.extras.superscript]
       enable = true
-[markup.goldmark.renderHooks.image]
-  useEmbedded = 'always'
-[markup.goldmark.renderHooks.link]
-  useEmbedded = 'always'
 
 [module.hugoVersion]
-  min = '0.163.0'
+  min = '0.171.0'
 
 [security]
   allowContent = ['.*']
