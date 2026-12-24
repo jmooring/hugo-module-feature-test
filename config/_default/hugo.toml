@@ -24,9 +24,4 @@
       enable = true
 
 [module.hugoVersion]
-  min = '0.171.0'
-
-[security]
-  allowContent = ['.*']
-  [security.exec]
-    allow = ['^(dart-)?sass$', '^go$', '^git$', '^node$', '^postcss$', '^tailwindcss$', '^babel$']
+  min = '0.173.0'

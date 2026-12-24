@@ -5,8 +5,3 @@
     render           = 'always'
   [cascade.target]
     path = '/content-formats/{asciidoc,pandoc,restructuredtext}'
-
-[security]
-  allowContent = ['.*']
-  [security.exec]
-    allow = ['^(dart-)?sass$', '^go$', '^git$', '^node$', '^postcss$', '^tailwindcss$', '^babel$', '^asciidoctor$', '^pandoc$', '^rst2html$']
