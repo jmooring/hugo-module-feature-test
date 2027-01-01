@@ -24,4 +24,4 @@
       enable = true
 
 [module.hugoVersion]
-  min = '0.173.0'
+  min = '0.174.0'
